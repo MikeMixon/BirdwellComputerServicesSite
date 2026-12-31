@@ -17,12 +17,15 @@
 
   <style>
     /* Responsive layout applies only to the Remote Support page. */
-    .payment-hero { padding-bottom: 42px; }
-    .remote-support-grid-section { padding: 28px 0 48px; }
+    body#top { min-height: 100vh; display: flex; flex-direction: column; }
+    body#top > #footer { margin-top: auto; flex-shrink: 0; }
+    .payment-hero { padding-bottom: 42px; flex-shrink: 0; }
+    .remote-support-grid-section { padding: 32px 0 48px; }
+    .remote-support-grid-section > .container { width: calc(100% - 48px); max-width: 1450px; }
     .remote-support-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 18px;
+      gap: 22px;
       align-items: stretch;
     }
     .remote-support-grid .card-link { min-width: 0; border-radius: 16px; }
@@ -37,22 +40,23 @@
       height: 100%;
       border-radius: 16px;
     }
-    .remote-support-grid .support-content { padding: 20px 12px; }
+    .remote-support-grid .support-content { padding: 32px 16px; }
     .remote-support-grid .support-avatar {
-      width: 84px;
-      height: 84px;
-      margin-bottom: 8px;
+      width: 118px;
+      height: 118px;
+      margin-bottom: 12px;
       border-width: 3px;
     }
     .remote-support-grid .support-text h3 {
-      font-size: 22px;
-      margin: 8px 0 14px;
+      font-size: 26px;
+      margin: 10px 0 18px;
     }
     .remote-support-grid .support-btn {
-      padding: 10px 20px;
-      font-size: 15px;
+      padding: 13px 28px;
+      font-size: 16px;
     }
     @media (max-width: 767px) {
+      .remote-support-grid-section > .container { width: 100%; }
       .remote-support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .remote-support-grid .support-content { padding: 16px 8px; }
       .remote-support-grid .support-avatar { width: 72px; height: 72px; }
