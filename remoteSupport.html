@@ -7,14 +7,67 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- Bootstrap & Template CSS -->
-  <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="../assets/css/font-awesome.min.css">
-  <link rel="stylesheet" href="../assets/css/owl.carousel.css">
-  <link rel="stylesheet" href="../assets/css/owl.theme.default.css">
-  <link rel="stylesheet" href="../assets/css/templatemo-style.css">
-  <link rel="stylesheet" href="../assets/css/style.css">
-  <link rel="icon" type="image/x-icon" href="../assets/images/Logo2.ico">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+  <link rel="stylesheet" href="assets/css/owl.carousel.css">
+  <link rel="stylesheet" href="assets/css/owl.theme.default.css">
+  <link rel="stylesheet" href="assets/css/templatemo-style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/x-icon" href="assets/images/Logo2.ico">
 
+  <style>
+    /* Responsive layout applies only to the Remote Support page. */
+    .payment-hero { padding-bottom: 42px; }
+    .remote-support-grid-section { padding: 28px 0 48px; }
+    .remote-support-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+    .remote-support-grid .card-link { min-width: 0; border-radius: 16px; }
+    .remote-support-grid .card-link:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 5px;
+    }
+    .remote-support-grid .support-card {
+      margin: 0;
+      width: 100%;
+      max-width: none;
+      height: 100%;
+      border-radius: 16px;
+    }
+    .remote-support-grid .support-content { padding: 20px 12px; }
+    .remote-support-grid .support-avatar {
+      width: 84px;
+      height: 84px;
+      margin-bottom: 8px;
+      border-width: 3px;
+    }
+    .remote-support-grid .support-text h3 {
+      font-size: 22px;
+      margin: 8px 0 14px;
+    }
+    .remote-support-grid .support-btn {
+      padding: 10px 20px;
+      font-size: 15px;
+    }
+    @media (max-width: 767px) {
+      .remote-support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .remote-support-grid .support-content { padding: 16px 8px; }
+      .remote-support-grid .support-avatar { width: 72px; height: 72px; }
+      .remote-support-grid .support-text h3 { font-size: 20px; }
+    }
+    @media (max-width: 340px) {
+      .remote-support-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .remote-support-grid *, .remote-support-grid *::before, .remote-support-grid *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
 
 <body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
@@ -63,138 +116,57 @@
 
 
         
-<!--MARK: MIKE -->
-                <!-- Michael:Pic:link -->
-                <div class="col-md-6 col-sm-12">
-
-    <a href="https://sos.splashtop.com/en/sos-download"
-       target="_blank"
-       class="card-link">
-
+<section class="remote-support-grid-section" aria-label="Remote support technicians">
+  <div class="container">
+    <div class="remote-support-grid">
+      <a href="https://sos.splashtop.com/en/sos-download" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Michael">
         <div class="panel panel-info support-card">
-            <div class="panel-body support-content">
-
-                <img src="../assets/images/Michael.jpg"
-                     alt="Michael"
-                     class="support-avatar">
-
-                <div class="support-text">
-                    <h3>Michael</h3>
-                    <span class="btn btn-danger support-btn">Connect</span>
-                </div>
-
+          <div class="panel-body support-content">
+            <img src="assets/images/Michael.jpg" alt="" class="support-avatar">
+            <div class="support-text">
+              <h3>Michael</h3>
+              <span class="btn btn-danger support-btn">Connect</span>
             </div>
+          </div>
         </div>
-
-    </a>
-</div>
-
-        <!-- Cody:Pic:link -->
-         <div class="col-md-6 col-sm-12">
-
-    <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&aeid=5cef9cfdea16466cb91fc3a36e716d97"
-       target="_blank"
-       class="card-link">
-
+      </a>
+      <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Cody">
         <div class="panel panel-info support-card">
-            <div class="panel-body support-content">
-
-                <img src="../assets/images/Cody.jpg"
-                     alt="Cody"
-                     class="support-avatar">
-
-                <div class="support-text">
-                    <h3>Cody</h3>
-                    <span class="btn btn-danger support-btn">Connect</span>
-                </div>
-
+          <div class="panel-body support-content">
+            <img src="assets/images/Cody.jpg" alt="" class="support-avatar">
+            <div class="support-text">
+              <h3>Cody</h3>
+              <span class="btn btn-danger support-btn">Connect</span>
             </div>
+          </div>
         </div>
-        
-    </a>
-</div>
-
-        <!-- Luis:Pic:link -->
-         <div class="col-md-6 col-sm-12">
-
-    <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&aeid=5cef9cfdea16466cb91fc3a36e716d97"
-       target="_blank"
-       class="card-link">
-
+      </a>
+      <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Luis">
         <div class="panel panel-info support-card">
-            <div class="panel-body support-content">
-
-                <img src= "../assets/images/Luis.jpg"
-                     alt="Luis"
-                     class="support-avatar">
-
-                <div class="support-text">
-                    <h3>Luis</h3>
-                    <span class="btn btn-danger support-btn">Connect</span>
-                </div>
-
+          <div class="panel-body support-content">
+            <img src="assets/images/Luis.jpg" alt="" class="support-avatar">
+            <div class="support-text">
+              <h3>Luis</h3>
+              <span class="btn btn-danger support-btn">Connect</span>
             </div>
+          </div>
         </div>
-
-    </a>
-</div>
-
-            <!-- Raina:Pic:link -->
-            <div class="col-md-6 col-sm-12">
-
-           <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&aeid=5cef9cfdea16466cb91fc3a36e716d97"
-                target="_blank"
-                class="card-link">
-
-            <div class="panel panel-info support-card">
-                <div class="panel-body support-content">
-
-                    <img src="../assets/images/Raina.jpg"
-                        alt="Raina"
-                        class="support-avatar">
-
-                    <div class="support-text">
-                        <h3>Raina</h3>
-                        <span class="btn btn-danger support-btn">Connect</span>
-                    </div>
-
-                </div>
-            </div>
-
-    </a>
-</div>
-
-        <div class="row text-center">
-
-            <!-- Names:Pic:link -->
-
-            <!-- Brian:Pic:link -->
-             <div class="center-block ">
-
-    <a href="https://www.fastsupport.com"
-       target="_blank"
-       class="card-link">
-
+      </a>
+      <a href="https://www.fastsupport.com" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Brian">
         <div class="panel panel-info support-card">
-            <div class="panel-body support-content center-block">
-
-                <img src="../assets/images/Brian.jpg"
-                     alt="Brian"
-                     class="support-avatar">
-
-                <div class="support-text">
-                    <h3>Brian</h3>
-                    <button class="btn btn-danger support-btn">Connect</button>
-                </div>
-
+          <div class="panel-body support-content">
+            <img src="assets/images/Brian.jpg" alt="" class="support-avatar">
+            <div class="support-text">
+              <h3>Brian</h3>
+              <span class="btn btn-danger support-btn">Connect</span>
             </div>
+          </div>
         </div>
-
-    </a>
-</div>
+      </a>
+    </div>
+  </div>
 </section>
 
-                        
 <!-- Footer -->
 <footer id="footer">
     <div class="container">
@@ -205,11 +177,10 @@
 </footer>
 
 <!-- Scripts -->
-<script src="../assets/js/jquery.js"></script>
-<script src="../assets/js/bootstrap.min.js"></script>
-<script src="../assets/js/custom.js"></script>
-<script src="../assets/js/owl.carousel.min.js"></script>
-<script src="../assets/js/smoothscroll.js"></script>
+<script src="assets/js/jquery.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="assets/js/custom.js"></script>
+<script src="assets/js/owl.carousel.min.js"></script>
+<script src="assets/js/smoothscroll.js"></script>
 </body>
 </html>
-                        
