@@ -1,20 +1,11 @@
-
-
-
-
+/* MARK: Full-width Logo */
 .full-width-logo {
     width: 100%;          /* Stretch image edge-to-edge */
     height: auto;         /* Maintain aspect ratio */
     display: block;       /* Removes any inline spacing */
     margin-bottom: 50px;  /* Adds space below image */
 }
-.full-width-logo {
-    width: 100%;          /* Stretch image edge-to-edge */
-    height: auto;         /* Maintain aspect ratio */
-    display: block;       /* Removes any inline spacing */
-    margin-bottom: 50px;  /* Adds space below image */
-}
-/* Circle for Contact */
+/* MARK: Legacy Support Card Base Styles */
 
 /* Make entire card clickable */
 .card-link {
@@ -27,7 +18,7 @@
 .support-card {
     width: 350px;                 /* Make card compact */
     margin: 20px auto;            /* Center the card horizontally */
-    text-align: center; 
+    text-align: center;
     border: 3px solid #dc3545;           /* Center all text and elements */
     border-radius: 14px;
     background: black;
@@ -59,7 +50,6 @@
     display: flex;
     flex-direction: column;      /* Stack vertically */
     align-items: center;         /* Center horizontally */
-    gap: -2px;
     position: relative;
     z-index: 1;
     padding: 15px;
@@ -74,13 +64,13 @@
     border: 3px solid #dc3545;
 }
 
-/* Text and button */ 
-.support-text h3 { 
-    margin: 15px; 
-} 
+/* Text and button */
+.support-text h3 {
+    margin: 15px;
+}
 .support-text p {
      margin: 10px;
-    
+
     }
 
 .support-btn {
@@ -112,10 +102,7 @@
     100% { background-position: 0% 50%; }
 }
 
-/* =========================
-    MARK:
-   REMOTE SUPPORT PAGE
-========================= */
+/* MARK: REMOTE SUPPORT PAGE */
 
 #remote {
     background:
@@ -124,7 +111,7 @@
     padding: 120px 0 80px;
 }
 
-/* PAGE TITLE */
+/* MARK: PAGE TITLE */
 
 #remote .home-info h2 {
     color: white;
@@ -149,10 +136,7 @@
     border-radius: 10px;
 }
 
-/* =========================
-    MARK:
-   CARD LINK
-========================= */
+/* MARK: CARD LINK */
 
 .card-link {
     text-decoration: none;
@@ -160,10 +144,7 @@
     display: block;
 }
 
-/* =========================
-    MARK:
-   SUPPORT CARDS
-========================= */
+/* MARK: SUPPORT CARDS */
 
 .support-card {
     position: relative;
@@ -189,7 +170,7 @@
     cursor: pointer;
 }
 
-/* RED FADE EFFECT */
+/* MARK: RED FADE EFFECT */
 
 .support-card::before {
     content: "";
@@ -214,7 +195,7 @@
     z-index: 0;
 }
 
-/* HOVER */
+/* MARK: HOVER */
 
 .support-card:hover::before {
     opacity: 1;
@@ -231,10 +212,7 @@
         0 0 60px rgba(220,53,69,.12);
 }
 
-/*=========================
-    MARK:
-   CARD CONTENT
-========================= */
+/* MARK: CARD CONTENT */
 
 .support-content {
     position: relative;
@@ -247,10 +225,7 @@
     padding: 40px 25px;
 }
 
-/* =========================
-    MARK:
-   AVATAR
-========================= */
+/* MARK: AVATAR */
 
 .support-avatar {
     width: 120px;
@@ -268,7 +243,7 @@
                 box-shadow 0.35s ease;
 }
 
-/* IMAGE POP */
+/* MARK: IMAGE POP */
 
 .support-card:hover .support-avatar {
     transform: scale(1.05);
@@ -277,10 +252,7 @@
         0 0 20px rgba(220,53,69,.45);
 }
 
-/* =========================
-    MARK:
-   TEXT
-========================= */
+/* MARK: TEXT */
 
 .support-text h3 {
     color: white;
@@ -291,10 +263,7 @@
     margin-bottom: 20px;
 }
 
-/* =========================
-    MARK:
-   CONNECT BUTTON
-========================= */
+/* MARK: CONNECT BUTTON */
 
 .support-btn {
     background:
@@ -320,7 +289,7 @@
     transition: all 0.3s ease;
 }
 
-/* BUTTON HOVER */
+/* MARK: BUTTON HOVER */
 
 .support-card:hover .support-btn {
     transform: scale(1.08);
@@ -336,10 +305,7 @@
         0 0 18px rgba(220,53,69,.45);
 }
 
-/* =========================
-    MARK:
-   TOP GLOW LINE
-========================= */
+/* MARK: TOP GLOW LINE */
 
 .support-card::after {
     content: "";
@@ -363,10 +329,7 @@
     opacity: .9;
 }
 
-/* =========================
-    MARK:
-   ANIMATION
-========================= */
+/* MARK: ANIMATION */
 
 @keyframes gradientShift {
 
@@ -383,10 +346,7 @@
     }
 }
 
-/* =========================
-    MARK:
-   MOBILE
-========================= */
+/* MARK: MOBILE */
 
 @media(max-width:768px){
 
@@ -430,8 +390,6 @@
     color: rgb(255, 255, 255);
 }
 
-
-
 /* Payment Button */
 
 .flex-center {
@@ -441,12 +399,7 @@
   height: 100%;
 }
 
-
-
-/* =========================
-    MARK:
-   CONTACT SECTION
-========================= */
+/* MARK: CONTACT SECTION */
 
 #contact {
     text-align: center;
@@ -464,10 +417,7 @@
     gap: 20px;
 }
 
-/* =========================
-    MARK:
-   CONTACT CARD
-========================= */
+/* MARK: CONTACT CARD */
 
 .contact-card {
     position: relative;
@@ -555,10 +505,7 @@
         0 0 60px rgba(220,53,69,.12);
 }
 
-/* =========================
-    MARK:
-   C TOP GLOW LINE
-========================= */
+/* MARK: C TOP GLOW LINE */
 
 .contact-card::after {
     content: "";
@@ -584,10 +531,7 @@
     z-index: 2;
 }
 
-/* =========================
-    MARK:
-   Contact TEXT
-========================= */
+/* MARK: Contact TEXT */
 
 .contact-content h4 {
     color: #ffffff;
@@ -611,10 +555,7 @@
 .contact-content a:hover {
     color: #dc3545;
 }
-/* =========================
-    MARK:
-   MAP
-   ========================= */
+/* MARK: MAP */
 
 .contact-map {
     margin-top: 50px;
@@ -627,9 +568,9 @@
     height: 400px;
     object-fit: cover;
     border-radius: 14px;
-   
+
     box-shadow: 0 10px 25px rgba(0,0,0,0.12);
-    
+
 }
 
 /* Map sizing */
@@ -642,10 +583,7 @@
     box-shadow: 0 10px 25px rgba(0,0,0,0.12);
 }
 
-/* =========================
-    MARK:
-   ANIMATION
-   ========================= */
+/* MARK: ANIMATION */
 
 @keyframes gradientShift {
     0% { background-position: 0% 50%; }
@@ -653,11 +591,7 @@
     100% { background-position: 0% 50%; }
 }
 
-
-/* =========================
-    MARK:
-   PAYMENT PAGE
-============================= */
+/* MARK: PAYMENT PAGE */
 
 body {
     background: #050505;
@@ -665,10 +599,7 @@ body {
     font-family: 'Segoe UI', sans-serif;
 }
 
-/* ========================
-    MARK:
-   NAVBAR
-========================= */
+/* MARK: NAVBAR */
 
 .custom-navbar {
     background: #0a0a0a;
@@ -693,10 +624,7 @@ body {
     color: white !important;
 }
 
-/* =========================
-    MARK:
-   HERO
-========================= */
+/* MARK: HERO */
 
 .payment-hero {
     padding: 140px 0 80px;
@@ -730,10 +658,7 @@ body {
     max-width: 650px;
 }
 
-/* =========================
-    MARK:
-   PAYMENT SECTION
-========================= */
+/* MARK: PAYMENT SECTION */
 
 .payment-section {
     padding: 70px 0;
@@ -809,10 +734,7 @@ body {
         0 0 60px rgba(220,53,69,.12);
 }
 
-/*=========================
-    MARK:
-   PAYMENT CARD TOP GLOW
-========================= */
+/* MARK: PAYMENT CARD TOP GLOW */
 
 .payment-card::after {
     content: "";
@@ -838,10 +760,7 @@ body {
     z-index: 2;
 }
 
-/* =========================
-    MARK:
-   PAYMENT TEXT
-========================= */
+/* MARK: PAYMENT TEXT */
 
 .payment-card h2 {
     color: white;
@@ -852,10 +771,7 @@ body {
     margin-bottom: 20px;
 }
 
-/* =========================
-    MARK:
-   Payment BUTTONS
-========================= */
+/* MARK: Payment BUTTONS */
 
 .pay-btn {
     background: linear-gradient(90deg, #d40000, #ff2b2b);
@@ -910,10 +826,7 @@ body {
     color: white;
 }
 
-/* =========================
-    MARK:
-   FEATURE BOX TOP GLOW
-========================= */
+/* MARK: FEATURE BOX TOP GLOW */
 
 .feature-box::after {
     content: "";
@@ -938,38 +851,35 @@ body {
 
     z-index: 2;
 }
-/* =========================
-    MARK:
-   FEATURES
-========================= */
+/* MARK: FEATURES */
 
-.features { 
-    margin-top: 50px; 
+.features {
+    margin-top: 50px;
 }
 
 .feature-box {
     position: relative;
-     overflow: hidden; 
+     overflow: hidden;
 
-     width: 100%; 
-     max-width: 360px; 
+     width: 100%;
+     max-width: 360px;
 
      margin: 20px auto;
 
-    border-radius: 20px; 
-    border: 1px solid rgba(255,255,255,.08); 
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.08);
 
-    background: rgba(15,15,15,.92); 
+    background: rgba(15,15,15,.92);
 
     backdrop-filter: blur(10px);
 
     padding: 25px;
     text-align: center;
 
-    transition: transform 0.35s ease, 
-    box-shadow 0.35s ease, 
-    border-color 0.35s ease; 
-    
+    transition: transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+
     cursor: pointer;
 }
 
@@ -1016,23 +926,20 @@ body {
         0 0 60px rgba(220,53,69,.12);
 }
 
-.feature-box i { 
-    font-size: 35px; 
-    color: #e30000; 
-    margin-bottom: 15px; 
-} 
-.feature-box h4 { 
+.feature-box i {
+    font-size: 35px;
+    color: #e30000;
+    margin-bottom: 15px;
+}
+.feature-box h4 {
     font-weight: 700;
      color: white;
 }
- .feature-box p { 
+ .feature-box p {
     color: #a8a8a8;
      margin: 0;
 }
-/* =========================
-    MARK:
-   MOBILE
-========================= */
+/* MARK: MOBILE */
 
 @media(max-width:768px){
 

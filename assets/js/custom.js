@@ -2,13 +2,12 @@
 
   "use strict";
 
-    // PRE LOADER
+    // MARK: PRE LOADER
     $(window).load(function(){
-      $('.preloader').fadeOut(1000); // set duration in brackets    
+      $('.preloader').fadeOut(1000); // set duration in brackets
     });
 
-
-    // MENU
+    // MARK: MENU
     $('.navbar-collapse a').on('click',function(){
       $(".navbar-collapse").collapse('hide');
     });
@@ -21,8 +20,7 @@
           }
     });
 
-
-    // HOME SLIDER & COURSES & CLIENTS
+    // MARK: HOME SLIDER & COURSES & CLIENTS
     $('.home-slider').owlCarousel({
       animateOut: 'fadeOut',
       items:1,
@@ -73,16 +71,20 @@
       }
     });
 
-
-    // SMOOTHSCROLL
+    // MARK: SMOOTHSCROLL
     $(function() {
       $('.custom-navbar a, #home a').on('click', function(event) {
         var $anchor = $(this);
+        var href = $anchor.attr('href');
+        // Only animate same-page fragment links; let navigation and external links work normally.
+        if (!href || href.charAt(0) !== '#' || href === '#') return;
+        var $target = $(href);
+        if (!$target.length) return;
           $('html, body').stop().animate({
-            scrollTop: $($anchor.attr('href')).offset().top - 49
+            scrollTop: $target.offset().top - 49
           }, 1000);
             event.preventDefault();
       });
-    });  
+    });
 
 })(jQuery);

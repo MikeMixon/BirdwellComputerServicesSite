@@ -1,190 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Birdwell Computer Services</title>
+  <head>
+    <meta charset="utf-8">
+    <title>Birdwell Computer Services</title>
 
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- Bootstrap & Template CSS -->
-  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/css/font-awesome.min.css">
-  <link rel="stylesheet" href="assets/css/owl.carousel.css">
-  <link rel="stylesheet" href="assets/css/owl.theme.default.css">
-  <link rel="stylesheet" href="assets/css/templatemo-style.css">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="icon" type="image/x-icon" href="assets/images/Logo2.ico">
+    <!-- MARK: Bootstrap & Template CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.css">
+    <link rel="stylesheet" href="assets/css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="assets/css/templatemo-style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/Logo2.ico">
 
-  <style>
-    /* Responsive layout applies only to the Remote Support page. */
-    body#top { min-height: 100vh; display: flex; flex-direction: column; }
-    body#top > #footer { margin-top: auto; flex-shrink: 0; }
-    .payment-hero { padding-bottom: 42px; flex-shrink: 0; }
-    .remote-support-grid-section { padding: 32px 0 48px; }
-    .remote-support-grid-section > .container { width: calc(100% - 48px); max-width: 1450px; }
-    .remote-support-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px;
-      align-items: stretch;
-    }
-    .remote-support-grid .card-link { min-width: 0; border-radius: 16px; }
-    .remote-support-grid .card-link:focus-visible {
-      outline: 3px solid #fff;
-      outline-offset: 5px;
-    }
-    .remote-support-grid .support-card {
-      margin: 0;
-      width: 100%;
-      max-width: none;
-      height: 100%;
-      border-radius: 16px;
-    }
-    .remote-support-grid .support-content { padding: 32px 16px; }
-    .remote-support-grid .support-avatar {
-      width: 118px;
-      height: 118px;
-      margin-bottom: 12px;
-      border-width: 3px;
-    }
-    .remote-support-grid .support-text h3 {
-      font-size: 26px;
-      margin: 10px 0 18px;
-    }
-    .remote-support-grid .support-btn {
-      padding: 13px 28px;
-      font-size: 16px;
-    }
-    @media (max-width: 767px) {
-      .remote-support-grid-section > .container { width: 100%; }
-      .remote-support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-      .remote-support-grid .support-content { padding: 16px 8px; }
-      .remote-support-grid .support-avatar { width: 72px; height: 72px; }
-      .remote-support-grid .support-text h3 { font-size: 20px; }
-    }
-    @media (max-width: 340px) {
-      .remote-support-grid { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .remote-support-grid *, .remote-support-grid *::before, .remote-support-grid *::after {
-        animation: none !important;
-        transition: none !important;
+    <!-- MARK: Remote Support Layout -->
+    <style>
+      /* Responsive layout applies only to the Remote Support page. */
+      body#top { min-height: 100vh; display: flex; flex-direction: column; }
+      body#top > #footer { margin-top: auto; flex-shrink: 0; }
+      .payment-hero { padding-bottom: 42px; flex-shrink: 0; }
+      .remote-support-grid-section { padding: 32px 0 48px; }
+      .remote-support-grid-section > .container { width: calc(100% - 48px); max-width: 1450px; }
+      .remote-support-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+        align-items: stretch;
       }
-    }
-  </style>
-</head>
+      .remote-support-grid .card-link { min-width: 0; border-radius: 16px; }
+      .remote-support-grid .card-link:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 5px;
+      }
+      .remote-support-grid .support-card {
+        margin: 0;
+        width: 100%;
+        max-width: none;
+        height: 100%;
+        border-radius: 16px;
+      }
+      .remote-support-grid .support-content { padding: 32px 16px; }
+      .remote-support-grid .support-avatar {
+        width: 118px;
+        height: 118px;
+        margin-bottom: 12px;
+        border-width: 3px;
+      }
+      .remote-support-grid .support-text h3 {
+        font-size: 26px;
+        margin: 10px 0 18px;
+      }
+      .remote-support-grid .support-btn {
+        padding: 13px 28px;
+        font-size: 16px;
+      }
+      @media (max-width: 767px) {
+        .remote-support-grid-section > .container { width: 100%; }
+        .remote-support-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+        .remote-support-grid .support-content { padding: 16px 8px; }
+        .remote-support-grid .support-avatar { width: 72px; height: 72px; }
+        .remote-support-grid .support-text h3 { font-size: 20px; }
+      }
+      @media (max-width: 340px) {
+        .remote-support-grid { grid-template-columns: 1fr; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .remote-support-grid *, .remote-support-grid *::before, .remote-support-grid *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
 
-<body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
+  <body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
 
-<!-- Navbar -->
-<section class="navbar custom-navbar navbar-fixed-top" role="navigation">
-    <div class="container">
+    <!-- MARK: Navbar -->
+    <section class="navbar custom-navbar navbar-fixed-top" role="navigation">
+      <div class="container">
         <div class="navbar-header">
-            <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                <span class="icon icon-bar"></span>
-                <span class="icon icon-bar"></span>
-                <span class="icon icon-bar"></span>
-            </button>
-            <a href="index.html" class="navbar-brand">Birdwell Computer Services</a>
+          <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+            <span class="icon icon-bar"></span>
+            <span class="icon icon-bar"></span>
+            <span class="icon icon-bar"></span>
+          </button>
+          <a href="index.html" class="navbar-brand">Birdwell Computer Services</a>
         </div>
         <div class="collapse navbar-collapse">
-            <ul class="nav navbar-nav navbar-nav-first">
-                <li><a href="index.html">Home</a></li>
-                <li class="active"><a href="remoteSupport.html">Remote Support</a></li>
-                <li><a href="https://bcs.servicedesk.atera.com/login?redirectTo=%2F" target="_blank" rel="noopener">Customer Portal</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="pay.html">Payment</a></li>
-            </ul>
+          <ul class="nav navbar-nav navbar-nav-first">
+            <li><a href="index.html">Home</a></li>
+            <li class="active"><a href="remoteSupport.html">Remote Support</a></li>
+            <li><a href="https://bcs.servicedesk.atera.com/login?redirectTo=%2F" target="_blank" rel="noopener">Customer Portal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="pay.html">Payment</a></li>
+          </ul>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- Remote Support Section -->
-<section class="payment-hero">
-    
+    <!-- MARK: Remote Support Section -->
+    <section class="payment-hero">
 
-  <div class="container">
+      <div class="container">
 
+        <h1>
+          Remote <span>Support</span>
+        </h1>
 
-    <h1>
-      Remote <span>Support</span>
-    </h1>
+        <p>
+          Get expert help from our skilled technicians without leaving your home or office. Our remote support services allow us to diagnose and resolve issues quickly and efficiently, saving you time and hassle.
+        </p>
 
-    <p>
-      Get expert help from our skilled technicians without leaving your home or office. Our remote support services allow us to diagnose and resolve issues quickly and efficiently, saving you time and hassle.
-    </p>
+      </div>
 
-  </div>
+    </section>
 
-</section>
-
-
-        
-<section class="remote-support-grid-section" aria-label="Remote support technicians">
-  <div class="container">
-    <div class="remote-support-grid">
-      <a href="https://sos.splashtop.com/en/sos-download" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Michael">
-        <div class="panel panel-info support-card">
-          <div class="panel-body support-content">
-            <img src="assets/images/Michael.jpg" alt="" class="support-avatar">
-            <div class="support-text">
-              <h3>Michael</h3>
-              <span class="btn btn-danger support-btn">Connect</span>
+    <!-- MARK: Technician Cards -->
+    <section class="remote-support-grid-section" aria-label="Remote support technicians">
+      <div class="container">
+        <div class="remote-support-grid">
+          <!-- MARK: Michael -->
+          <a href="https://sos.splashtop.com/en/sos-download" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Michael">
+            <div class="panel panel-info support-card">
+              <div class="panel-body support-content">
+                <img src="assets/images/Michael.jpg" alt="" class="support-avatar">
+                <div class="support-text">
+                  <h3>Michael</h3>
+                  <span class="btn btn-danger support-btn">Connect</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </a>
-      <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Cody">
-        <div class="panel panel-info support-card">
-          <div class="panel-body support-content">
-            <img src="assets/images/Cody.jpg" alt="" class="support-avatar">
-            <div class="support-text">
-              <h3>Cody</h3>
-              <span class="btn btn-danger support-btn">Connect</span>
+          </a>
+          <!-- MARK: Cody -->
+          <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Cody">
+            <div class="panel panel-info support-card">
+              <div class="panel-body support-content">
+                <img src="assets/images/Cody.jpg" alt="" class="support-avatar">
+                <div class="support-text">
+                  <h3>Cody</h3>
+                  <span class="btn btn-danger support-btn">Connect</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </a>
-      <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Luis">
-        <div class="panel panel-info support-card">
-          <div class="panel-body support-content">
-            <img src="assets/images/Luis.jpg" alt="" class="support-avatar">
-            <div class="support-text">
-              <h3>Luis</h3>
-              <span class="btn btn-danger support-btn">Connect</span>
+          </a>
+          <!-- MARK: Luis -->
+          <a href="https://bcs.servicedesk.atera.com/api/utils/agent-install/windows/?cid=833&amp;aeid=5cef9cfdea16466cb91fc3a36e716d97" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Luis">
+            <div class="panel panel-info support-card">
+              <div class="panel-body support-content">
+                <img src="assets/images/Luis.jpg" alt="" class="support-avatar">
+                <div class="support-text">
+                  <h3>Luis</h3>
+                  <span class="btn btn-danger support-btn">Connect</span>
+                </div>
+              </div>
             </div>
-          </div>
-        </div>
-      </a>
-      <a href="https://www.fastsupport.com" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Brian">
-        <div class="panel panel-info support-card">
-          <div class="panel-body support-content">
-            <img src="assets/images/Brian.jpg" alt="" class="support-avatar">
-            <div class="support-text">
-              <h3>Brian</h3>
-              <span class="btn btn-danger support-btn">Connect</span>
+          </a>
+          <!-- MARK: Brian -->
+          <a href="https://www.fastsupport.com" target="_blank" rel="noopener" class="card-link" aria-label="Connect with Brian">
+            <div class="panel panel-info support-card">
+              <div class="panel-body support-content">
+                <img src="assets/images/Brian.jpg" alt="" class="support-avatar">
+                <div class="support-text">
+                  <h3>Brian</h3>
+                  <span class="btn btn-danger support-btn">Connect</span>
+                </div>
+              </div>
             </div>
-          </div>
+          </a>
         </div>
-      </a>
-    </div>
-  </div>
-</section>
+      </div>
+    </section>
 
-<!-- Footer -->
-<footer id="footer">
-    <div class="container">
+    <!-- MARK: Footer -->
+    <footer id="footer">
+      <div class="container">
         <div class="row text-center">
-            <p>&copy; Birdwell Computers | Serving the South Texas Region since 1999!</p>
+          <p>&copy; Birdwell Computers | Serving the South Texas Region since 1999!</p>
         </div>
-    </div>
-</footer>
+      </div>
+    </footer>
 
-<!-- Scripts -->
-<script src="assets/js/jquery.js"></script>
-<script src="assets/js/bootstrap.min.js"></script>
-<script src="assets/js/custom.js"></script>
-<script src="assets/js/owl.carousel.min.js"></script>
-<script src="assets/js/smoothscroll.js"></script>
-</body>
+    <!-- MARK: Scripts -->
+    <script src="assets/js/jquery.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/smoothscroll.js"></script>
+    <script src="assets/js/custom.js"></script>
+  </body>
 </html>

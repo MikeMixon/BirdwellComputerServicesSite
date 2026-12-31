@@ -1,6 +1,6 @@
 /*
 
-Known Template 
+Known Template
 
 http://www.templatemo.com/tm-516-known
 
@@ -15,10 +15,7 @@ http://www.templatemo.com/tm-516-known
     padding-top: 70px;
   }
 
-
-  /*---------------------------------------
-     TYPOGRAPHY              
-  -----------------------------------------*/
+  /* MARK: TYPOGRAPHY */
 
   h1,h2,h3,h4,h5,h6 {
     font-family: 'Muli', sans-serif;
@@ -55,11 +52,7 @@ http://www.templatemo.com/tm-516-known
     line-height: 24px;
   }
 
-
-
-  /*---------------------------------------
-     GENERAL               
-  -----------------------------------------*/
+  /* MARK: GENERAL */
 
   html{
     -webkit-font-smoothing: antialiased;
@@ -167,22 +160,18 @@ http://www.templatemo.com/tm-516-known
     background: #f9f9f9;
   }
 
-  #team, 
+  #team,
   #testimonial {
     text-align: center;
   }
-  
+
   #google-map iframe {
     border: 0;
     width: 100%;
     height: 390px;
   }
 
-
-
-  /*---------------------------------------
-     BUTTONS               
-  -----------------------------------------*/
+  /* MARK: BUTTONS */
 
   .section-btn {
     background: transparent;
@@ -200,11 +189,7 @@ http://www.templatemo.com/tm-516-known
     border-color: transparent;
   }
 
-
-
-  /*---------------------------------------
-       PRE LOADER              
-  -----------------------------------------*/
+  /* MARK: PRE LOADER */
 
   .preloader {
     position: fixed;
@@ -250,11 +235,7 @@ http://www.templatemo.com/tm-516-known
     to {transform: rotate(360deg);}
   }
 
-
-
-  /*---------------------------------------
-      MENU              
-  -----------------------------------------*/
+  /* MARK: MENU */
 
   .custom-navbar {
     background: #201f1f;
@@ -332,20 +313,14 @@ http://www.templatemo.com/tm-516-known
     border-color: transparent;
   }
 
-
-
- /* =========================
-   HOME SECTION
-========================= */
+ /* MARK: HOME SECTION */
 
 #home {
     background: #050505;
     padding-bottom: 80px;
 }
 
-/* =========================
-   SLIDER
-========================= */
+/* MARK: SLIDER */
 
 .home-slider {
     margin-bottom: 60px;
@@ -360,9 +335,7 @@ http://www.templatemo.com/tm-516-known
     padding: 40px;
 }
 
-/* =========================
-   FEATURE BOXES
-========================= */
+/* MARK: FEATURE BOXES */
 
 #home .feature-thumb {
     position: relative;
@@ -449,9 +422,7 @@ http://www.templatemo.com/tm-516-known
     line-height: 1.8;
 }
 
-/* =========================
-   SUBTLE TOP LINE
-========================= */
+/* MARK: SUBTLE TOP LINE */
 
 #home .feature-thumb::after {
     content: "";
@@ -475,9 +446,7 @@ http://www.templatemo.com/tm-516-known
     opacity: .9;
 }
 
-/* =========================
-   ANIMATION
-========================= */
+/* MARK: ANIMATION */
 
 @keyframes gradientShift {
 
@@ -494,9 +463,7 @@ http://www.templatemo.com/tm-516-known
     }
 }
 
-/* =========================
-   MOBILE
-========================= */
+/* MARK: MOBILE */
 
 @media(max-width:768px){
 
@@ -515,12 +482,8 @@ http://www.templatemo.com/tm-516-known
     }
 
 }
-  
 
-
-  /*---------------------------------------
-     FOOTER              
-  -----------------------------------------*/
+  /* MARK: FOOTER */
 
   footer {
     background: #252020;
@@ -576,11 +539,7 @@ http://www.templatemo.com/tm-516-known
     margin: 5px 10px 5px 0;
   }
 
-
-
-  /*---------------------------------------
-     RESPONSIVE STYLES              
-  -----------------------------------------*/
+  /* MARK: RESPONSIVE STYLES */
 
   @media screen and (max-width: 1170px) {
     .custom-navbar .navbar-nav.navbar-nav-first {
@@ -609,7 +568,6 @@ http://www.templatemo.com/tm-516-known
       margin-top: 50px;
     }
   }
-
 
   @media only screen and (min-width: 768px) and (max-width: 991px) {
     .custom-navbar .nav li a {
@@ -673,7 +631,6 @@ http://www.templatemo.com/tm-516-known
       margin: 0 auto;
     }
   }
-
 
   @media only screen and (max-width: 580px) {
     h2 {
